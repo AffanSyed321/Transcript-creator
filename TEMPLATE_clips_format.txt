@@ -1,0 +1,71 @@
+# Template for Marking Clips in Word Documents
+
+Use this format in your Word documents to mark which sections you want to extract.
+
+## Format
+
+Clip #1:
+[HH:MM:SS] Some text before the marker. *** Text you want to extract starts here.
+[HH:MM:SS] More text that you want in the clip...
+[HH:MM:SS] Even more text in the clip...
+[HH:MM:SS] Final text in the clip. *** Text after the marker gets excluded.
+
+Clip #2:
+[HH:MM:SS] Context text. **** Another clip starts here with 4 asterisks.
+[HH:MM:SS] This is also included...
+[HH:MM:SS] Until the closing marker. **** End of clip.
+
+## Important Rules
+
+1. **Markers**: Use *** (3 asterisks) or **** (4 asterisks)
+2. **Timestamps**: Each line should have [HH:MM:SS] or [MM:SS] format
+3. **Opening marker**: Place *** right before the text you want to start extracting
+4. **Closing marker**: Place *** right after the text you want to stop extracting
+5. **Clip numbers**: Use "Clip #1:", "Clip #2:", etc. as headers
+
+## Example from Real Transcript
+
+Clip #1:
+[00:42:04] actually talk about the bills, your job. Yeah. *** Will AI take my job?
+[00:42:09] What's your stance on that? What's going to happen? I think AI can absolutely
+[00:42:15] take people's jobs because of the way that Silicon Valley has started pitching
+[00:42:20] the technology to try and earn back all the money that they're spending, which they're going to executives and saying,
+[00:42:27] "We can make your workforce a lot cheaper by giving you these AI tools." But there was a really funny headline
+[00:42:34] recently where a company declared, "We have entered the AI era." And then fired a bunch of people to replace them with
+[00:42:40] AI tools. And then a few weeks later they were like, "Oops, this these AI tools are not good enough. Can you
+[00:42:46] please come back?" Right? So the reason why AI is going to automate jobs is not always going to be
+[00:42:52] because the AI tools are actually up to snuff. It's because people are putting
+[00:42:57] the cart before the horse and just getting rid of workers being pulled into this aure that AI is the solution. ***
+
+[00:43:00] Some text that won't be included because it's after the closing marker.
+
+Clip #2:
+[00:10:26] do so.*** Is Sam Altman forming a cult? I've started increasingly thinking that
+[00:10:32] the best way to actually understand the AI world is Dune. Okay. where you create this mythology.
+[00:10:40] So Paul Atreides his mom, right? She creates this mythology around him being
+[00:10:47] the coming of the Messiah. And most people who hear this myth for the first
+[00:10:53] time, they don't realize that it was handcrafted to control the people and
+[00:10:58] make sure that Paul would ultimately have power. And eventually as he steps into this, he
+[00:11:06] starts to forget that the myth was originally a creation and he starts to believe in it himself. Right? And I
+[00:11:12] think this is exactly what's happening in the AI world with the kind of rhetoric that they use where they talk
+[00:11:18] about building digital gods and digital demons literally is that they created this mythology. At
+[00:11:24] some point, someone created a mythology around the the extraordinary power of
+[00:11:31] these technologies and the need to usher it in carefully,
+[00:11:36] very conveniently by the people that created that mythology. And now we are at a place where essentially
+[00:11:44] everyone that exists in this ecosystem in Silicon Valley has forgotten or has come to believe or maybe always believed
+[00:11:52] that this is their sole purpose and this is what they need to do for the world.*** One of the things you talk about in the
+
+## Tips
+
+- Be generous with context - include full sentences/thoughts
+- Make sure opening and closing markers are on timestamped lines
+- Use descriptive clip names: "Clip #1: Will AI take my job?"
+- Check spelling matches the actual transcript JSON (e.g., "Altman" not "Alman")
+- If the script can't find a clip, try using more words in start_text/end_text
+
+## After Marking
+
+1. Save your Word document
+2. Update `extract_marked_v2.py` with clip details (or use auto-detection)
+3. Run: `./run_extraction.sh your_transcript.json your_document.docx`
+4. Get precise word-level timestamps in `marker_only_extracted.txt`

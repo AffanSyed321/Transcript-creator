@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Large files - example data (exclude actual transcripts and outputs)
+*_transcript_full.json
+*_extracted.txt
+clips_config.json
+marker_only_clips.json
+precise_marker_clips.json
+manual_marker_clips.json
+marker_clips_config.json
+clips_section.txt
+extracted_clips.txt
+marker_only_extracted.txt
+
+# But keep documentation and templates
+!TEMPLATE_*.txt
+!README.md
+!QUICK_START.md
+
+# Word documents
+*.docx
+*.doc
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
